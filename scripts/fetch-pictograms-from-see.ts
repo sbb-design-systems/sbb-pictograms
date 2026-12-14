@@ -61,7 +61,7 @@ const processDokumente = (piktogramm: SEEPiktogrammData) => {
                     generateFile(piktogramm, dokument, false)
                 })
             })
-        } else { console.log(response) }
+        } else { throw new Error(`Error fetching dokumente for piktogramm ${piktogramm.id}: ${response.status} ${response.statusText}`) }
     })
 }
 
